@@ -20,6 +20,7 @@
 - Verdict: **fail** - mAP50 not above the supervised-only reference
 - val mAP50 (Car, Pedestrian, Cyclist): **0.1993** (reference: 0.3448)
 - Training loss, first 10 % -> last 10 % of steps: 2.55839 -> 0.26753
+- Re-check with 10x training steps: **fail** - val mAP50 (Car, Pedestrian, Cyclist) = 0.2361 (reference 0.2937)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
